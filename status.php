@@ -14,14 +14,3 @@ $serviceName = $argv[1] ?? 'demo';
 echo serviceStatus($serviceName) . PHP_EOL;
 
 
-
-/* 
-
-Come testarlo da terminale
-•	php status.php
-•	php status.php api
-•	php status.php database
-Output atteso (esempio):
-Servizio api: pronto
-Servizio database: pronto
-*/  
